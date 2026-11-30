@@ -38,7 +38,7 @@ Reusing your assignment pipeline and code is expected and right. Credit attaches
 
 ## The rest of the week
 
-- **Friday:** this week's desk lead posts the Desk Summary: 3 to 5 sentences synthesizing the desk's notes, including the required field, where the notes disagree or sit in tension.
+- **Friday:** this week's desk lead posts the Desk Summary: 3 to 5 sentences synthesizing the desk's notes, including the required field, where the notes disagree or sit in tension. If it is not up by Saturday, any desk member may post it; a summary posted by Saturday 11:59 pm counts as on time, and completion credit goes to every member of the desk.
 - **Friday to Sunday:** your cross-desk critique on one other desk's board, under three rules: it contains a question that desk has not answered; it anchors to something specific in a note or summary; and it raises a point earlier critiques have not. Within your own desk, replies are welcome but must challenge the ranking or the tension named in the Desk Summary.
 
 Nothing your desk-mates do or fail to do affects your grade: a missing note appears as a missing name.
