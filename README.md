@@ -21,10 +21,11 @@ Course files for ERM 424, Northwestern University School of Professional Studies
 | `docs/ai_protocol/` | The AI Protocol page, the Module 3, Module 5 and Module 6 role prompts, and the Part B disclosure form (AI means artificial intelligence) |
 | `docs/module_05/` | The Lakefill engagement documents for Module 5: the Chief Risk Officer's sponsor letter, the engagement charter template and a worked example for a different sponsor, the Analyst Note template with the week 5 topics, the coverage memo template, and the Basel event-type reference sheet |
 | `docs/module_06/` | The Module 6 documents: the claim-family menu (the four kinds of claim, each with a worked example for a different organization) and the analysis plan template for the week 6 Analyst Note |
+| `docs/module_07/` | The Module 7 documents: the driver menu (the four kinds of driver, each with an example for a different organization, and a worked brief beside a weak one) and the candidate-driver brief template for the week 7 Analyst Note |
 | `docs/media/` | The risk analytics workflow one-pager |
 | `docs/sync/` | The week 2 live-session notebook, added after that session |
 
-Module 4 and Modules 7 to 10 are added as the course progresses.
+Module 4, the Module 7 notebook and Modules 8 to 10 are added as the course progresses.
 
 ## About the data
 
