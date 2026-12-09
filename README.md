@@ -22,7 +22,7 @@ Course files for ERM 424, Northwestern University School of Professional Studies
 | `docs/module_05/` | The Lakefill engagement documents for Module 5: the Chief Risk Officer's sponsor letter, the engagement charter template and a worked example for a different sponsor, the Analyst Note template with the week 5 topics, the coverage memo template, and the Basel event-type reference sheet |
 | `docs/module_06/` | The Module 6 documents: the claim-family menu (the four kinds of claim, each with a worked example for a different organization) and the analysis plan template for the week 6 Analyst Note |
 | `docs/module_07/` | The Module 7 documents: the driver menu (the four kinds of driver, each with an example for a different organization, and a worked brief beside a weak one) and the candidate-driver brief template for the week 7 Analyst Note |
-| `docs/media/` | The risk analytics workflow one-pager |
+| `docs/media/` | The risk analysis workflow one-pager |
 | `docs/sync/` | The week 2 live-session notebook, added after that session |
 
 Module 4, the Module 7 notebook and Modules 8 to 10 are added as the course progresses.
@@ -39,7 +39,7 @@ Use the Q&A discussion in Canvas or office hours. Please do not open issues or p
 
 | Module | What you'll be doing | Notebook |
 |---|---|---|
-| Module 1: The Risk Analytics Workflow and Your Toolkit | Confirm your Colab environment works, then make two small code changes and rerun them. Graded for completion only. | [Toolkit Check](https://colab.research.google.com/github/nybabot/ERM424/blob/main/notebooks/student/ERM424_M1_Toolkit_Check.ipynb) |
+| Module 1: The Risk Analysis Workflow and Your Toolkit | Confirm your Colab environment works, then make two small code changes and rerun them. Graded for completion only. | [Toolkit Check](https://colab.research.google.com/github/nybabot/ERM424/blob/main/notebooks/student/ERM424_M1_Toolkit_Check.ipynb) |
 | Module 2: Getting Honest with Data: Variable Types, Summaries, and Profiling | Classify and summarize every column of the claims data by hand, check a profiling tool against your findings, see what happens at 1,000 times the size, and write a data-quality note. | [First Contact](https://colab.research.google.com/github/nybabot/ERM424/blob/main/notebooks/student/ERM424_M2_First_Contact.ipynb) |
 | Module 3: Cleaning and Preparing Risk Data | Join the claims and policyholder tables, investigate missingness, and clean the data with a logged decision for each change (Part A). Then run and audit an AI-proposed cleaning script (Part B). | [Clean It Twice](https://colab.research.google.com/github/nybabot/ERM424/blob/main/notebooks/student/ERM424_M3_Clean_It_Twice.ipynb) |
 | Module 3: Cleaning and Preparing Risk Data | Run the van Buuren Chapter 1 demonstrations in Python alongside the reading. Ungraded. | [van Buuren Companion](https://colab.research.google.com/github/nybabot/ERM424/blob/main/notebooks/companion/ERM424_M3_vanBuuren_Companion.ipynb) |
